@@ -1,4 +1,4 @@
-# Welcome to the Hontokun-frontend wiki!
+# wikiへようこそ
 
 ## コンポーネント仕様
 - [[ Header | Header ]]
